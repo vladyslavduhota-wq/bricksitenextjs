@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "The Rector's Things. A Common Cause. KSE Auction",
-    "description": "A charity auction of personal belongings of Tymofiy Brik, Rector of KSE. Live bidding, tentatively on 4 December.",
+    "description": "A charity auction of personal belongings of Tymofiy Brik, Rector of KSE. Live bidding on 18 December as part of the Garage Sale.",
     "ogTitle": "The Rector's Things. A Common Cause.",
-    "ogDescription": "A charity auction of Tymofiy Brik's personal belongings. Tentatively 4 December."
+    "ogDescription": "A charity auction of Tymofiy Brik's personal belongings. 18 December, as part of the Garage Sale."
   },
   "common": {
     "close": "Close",
@@ -27,20 +27,21 @@
     "photoAlt": "Tymofiy Brik, Rector of KSE",
     "name": "Tymofiy Brik",
     "role": "Rector of the Kyiv School of Economics",
-    "badge": "KSE AUCTION • THE RECTOR'S THINGS • 4 DEC • ",
-    "ticketDate": "December, tentatively",
-    "ticketLabel": "live bidding",
+    "badge": "KSE AUCTION • THE RECTOR'S THINGS • 18 DEC • ",
+    "ticketDate": "December",
+    "ticketLabel": "part of the Garage Sale",
     "strike": "Strike the gavel",
     "how": "How it works",
-    "format": "Live bidding",
-    "dateLabel": "Tentatively",
-    "date": "4 December"
+    "format": "Part of the Garage Sale",
+    "dateLabel": "Live bidding",
+    "date": "18 December",
+    "ticketDay": "18"
   },
   "marquee": [
     "The Rector's things",
     "A common cause",
-    "Tentatively 4 December",
-    "Live bidding",
+    "18 December",
+    "Garage Sale",
     "KSE auction"
   ],
   "about": {
@@ -70,8 +71,8 @@
       },
       "bid": {
         "title": "Come and bid",
-        "text": "Just come to the live event.",
-        "status": "Tentatively 4 December"
+        "text": "Just come to the Garage Sale: the auction is part of it.",
+        "status": "18 December"
       },
       "result": {
         "title": "Win",
@@ -82,8 +83,8 @@
   },
   "countdown": {
     "title": "Until the auction",
-    "date": "4 December",
-    "text": "Live bidding at the event with the Rector. The date is tentative.",
+    "date": "18 December",
+    "text": "The auction takes place live as part of the Garage Sale.",
     "units": {
       "d": "days",
       "h": "hours",
@@ -101,7 +102,7 @@
     "items": {
       "when": {
         "q": "When is the auction?",
-        "a": "We are opening the site with the lots in advance so you can look through everything and pick your favourites. The bidding itself takes place live at an offline event with Rector Tymofiy Brik (tentatively 4 December)."
+        "a": "We are opening the site with the lots in advance so you can look through everything and pick your favourites. The bidding itself takes place live with Rector Tymofiy Brik as part of the Garage Sale on 18 December."
       },
       "bidding": {
         "q": "How will bidding work?",
@@ -113,7 +114,7 @@
       },
       "who": {
         "q": "Who can take part?",
-        "a": "In the hall: students, faculty, KSE staff, alumni and guests of the university who register for the offline event (the number of seats is limited). Online, you can join through the stream: scan the QR code on screen and sign in on the site to place a bid."
+        "a": "In the hall: students, faculty, KSE staff, alumni and guests of the university who come to the Garage Sale. Online, you can join through the stream: scan the QR code on screen and sign in on the site to place a bid."
       },
       "payment": {
         "q": "How do I pay for and receive a lot I won?",

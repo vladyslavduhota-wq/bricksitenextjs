@@ -310,7 +310,7 @@ function Hero() {
           </motion.div>
           <motion.div style={reduce ? {} : ticket} className="absolute left-[-28px] top-8 z-10 max-lg:hidden">
             <div key={hits} className="hero-ticket flex items-center gap-3 bg-accent text-accent-foreground" style={replay}>
-              <span className="text-3xl font-bold leading-none">4</span>
+              <span className="text-3xl font-bold leading-none">{t("ticketDay")}</span>
               <span className="text-xs leading-snug"><b className="block">{t("ticketDate")}</b>{t("ticketLabel")}</span>
             </div>
           </motion.div>

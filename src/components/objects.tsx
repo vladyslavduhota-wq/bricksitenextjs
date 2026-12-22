@@ -11,7 +11,7 @@ const Coin = () => (
   <svg viewBox="0 0 80 80" className="h-full w-full"><circle cx="40" cy="40" r="36" className="fill-primary" /><circle cx="40" cy="40" r="27" className="fill-none stroke-accent" strokeWidth="3" strokeDasharray="4 5" /><text x="40" y="49" textAnchor="middle" className="fill-accent" fontSize="26" fontWeight="700">₴</text></svg>
 );
 const Paddle = () => (
-  <svg viewBox="0 0 70 120" className="h-full w-full"><rect x="30" y="58" width="10" height="58" rx="5" className="fill-primary" /><circle cx="35" cy="34" r="31" className="fill-card stroke-primary" strokeWidth="3" /><text x="35" y="45" textAnchor="middle" className="fill-primary" fontSize="28" fontWeight="700">18</text></svg>
+  <svg viewBox="0 0 70 120" className="h-full w-full"><rect x="30" y="58" width="10" height="58" rx="5" className="fill-primary" /><circle cx="35" cy="34" r="31" className="fill-card stroke-primary" strokeWidth="3" /><text x="35" y="45" textAnchor="middle" className="fill-primary" fontSize="28" fontWeight="700">12</text></svg>
 );
 const Ticket = () => (
   <svg viewBox="0 0 120 60" className="h-full w-full"><path d="M4 4h112v18a8 8 0 0 0 0 16v18H4V38a8 8 0 0 0 0-16Z" className="fill-card stroke-primary" strokeWidth="2.5" /><path d="M84 8v44" className="stroke-primary" strokeWidth="2" strokeDasharray="4 4" /><text x="44" y="38" textAnchor="middle" className="fill-primary" fontSize="16" fontWeight="700">ЛОТ</text></svg>
